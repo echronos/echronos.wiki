@@ -1,3 +1,3 @@
 Welcome to the echronos wiki!
 
-[Pregenerated Manuals](Manuals)
+[Pregenerated Manuals](API Manuals)
