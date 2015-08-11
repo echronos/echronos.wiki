@@ -1,3 +1,3 @@
-Welcome to the echronos wiki!
+Welcome to the eChronos wiki!
 
 [Pregenerated Manuals](API Manuals)
