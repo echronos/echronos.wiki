@@ -8,3 +8,6 @@
 ## PPC e500 Manuals
 * [Phact PPC API Manual](Manuals/phact-ppce500.pdf)
 * [Kochab PPC API Manual](Manuals/kochab-ppce500.pdf)
+
+## x86 POSIX Manuals
+* [Rigel API Manual](Manuals/rigel-x86-posix.pdf)
